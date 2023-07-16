@@ -36,7 +36,7 @@ The script generates two output files:
 
 This project was developed by Yiheng Du.
 
-###Education and Qualifications
+### Education and Qualifications
 
 Research School of Biology, Australian National University (ACT, ACT, AU)
 
