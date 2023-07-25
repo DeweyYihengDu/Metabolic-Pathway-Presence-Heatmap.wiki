@@ -50,11 +50,11 @@ Research School of Biology, Australian National University (ACT, ACT, AU)
 
 Education details: [Link](https://www.anu.edu.au/)
 
-Shandong University of Science and Technology (Weihai, Shandong, CN)
+Shandong University(Shandong, CN)
 
 2019 to 2023 | Bachelor (Biology)
 
-Education details: [Link](http://www.sdust.edu.cn/)
+Education details: [Link](http://www.sdu.edu.cn/)
 
 ## References
 
