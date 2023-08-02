@@ -9,6 +9,8 @@ To run this project, you will need Python 3.6 or later and the following Python 
 + seaborn
 + matplotlib
 + requests
+
+
 You can install these packages using pip:
 
 ```
